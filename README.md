@@ -80,19 +80,19 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [7Invensun Domain Security](https://apis.io/security/7invensun/7invensun-domain-security/)
+- [7Invensun Technology Domain Security](https://apis.io/security/7invensun/7invensun-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [7Invensun Plans Pricing](https://apis.io/plans/7invensun/7invensun-plans-pricing/)
+- [7Invensun Technology Plans Pricing](https://apis.io/plans/7invensun/7invensun-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [7Invensun Rate Limits](https://apis.io/rate-limits/7invensun/7invensun-rate-limits/)
+- [7Invensun Technology Rate Limits](https://apis.io/rate-limits/7invensun/7invensun-rate-limits/)
 
 ## Where to find this API
 
@@ -106,16 +106,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 6.5** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 7.1** — minimal · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 55.4 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 2.6 |
-| Developer ergonomics | 3.6 |
-| Access clarity | 5.3 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 6.0 |
+| Access clarity | 8.5 |
 
 **Agent readiness 2.5** — human-only
 
@@ -140,8 +140,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 7.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 1.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/7invensun/](https://apis.io/providers/7invensun/).
 
